@@ -13,7 +13,7 @@ export default defineUserConfig({
     logo: '/mark.svg',
     repo: 'M-1202/my-notes',
     search: { provider: 'local' },
-    markdown: { math: { type: 'mathjax' } }, navbar: [
+    navbar: [
       { text: '首页', link: '/' },
       { text: 'AI 笔记', link: '/ai/codex/' },
       { text: '提示词', link: '/ai/prompts/' },
